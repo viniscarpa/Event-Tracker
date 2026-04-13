@@ -1,0 +1,32 @@
+{
+  "eventos": [
+    {
+      "descricao": "Estudar React",
+      "inicio": "2026-03-24T09:00",
+      "fim": "2026-03-24T13:00",
+      "completo": false,
+      "id": 101
+    },
+    {
+      "descricao": "Fazer Alguma coisa (Demora)",
+      "inicio": "2026-03-26T05:00",
+      "fim": "2026-03-26T11:00",
+      "completo": false,
+      "id": 102
+    },
+    {
+      "descricao": "Fazer alguma outra coisa (Demora muito)",
+      "inicio": "2026-03-28T08:00",
+      "fim": "2026-03-28T18:00",
+      "completo": false,
+      "id": 103
+    },
+    {
+      "descricao": "Estudar Recoil",
+      "inicio": "2026-03-25T09:00",
+      "fim": "2026-03-25T11:00",
+      "completo": false,
+      "id": 104
+    }
+  ]
+}
